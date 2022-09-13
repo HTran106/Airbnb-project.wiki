@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-![Airbnb Schema](https://airbnb-files.s3.us-west-1.amazonaws.com/airbnb-dbdiagram.png)
+![Airbnb Schema](https://airbnb-files.s3.us-west-1.amazonaws.com/airbnb-dbdiagram2.png)
 
 ## API Documentation
 
