@@ -1318,7 +1318,7 @@ Delete an existing image.
 - Request
 
   - Method: Delete
-  - URL: /api/images/:imageId
+  - URL: /api/spot/:spotId/images/:imageId
   - Body: none
 
 - Successful Response
