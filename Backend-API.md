@@ -575,7 +575,7 @@ Returns all the reviews written by the current user.
 - Request
 
   - Method: Get
-  - URL: /api/reviews
+  - URL: /api/my/reviews
   - Body: none
 
 - Successful Response
