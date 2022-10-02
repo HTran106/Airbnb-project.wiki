@@ -414,7 +414,7 @@ Creates and returns a new spot.
       "price": 123,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36",
-      "images": [url]
+      "images": ["url"]
       "Owner": {
           "id",
           "firstName",
@@ -498,7 +498,7 @@ Updates and returns an existing spot.
       "price": 123,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-20 10:06:40"
-      "images": [url]
+      "images": ["url"]
     }
     ```
 
@@ -961,7 +961,7 @@ Return all the bookings that the current user has made.
             "lng": -122.4730327,
             "name": "App Academy",
             "price": 123,
-            "images": [url]
+            "images": ["url"]
           },
           "userId": 2,
           "startDate": "2021-11-19",
@@ -1464,13 +1464,13 @@ Delete an existing image.
   - Body:
 
     ```json
-    "Bookings" : "[{
+    "Bookings" : [{
       "id",
       "spotId",
       "userId",
       "createdAt",
       "updatedAt",
-      "Spot": {
+      "Spot": "{
              "id",
              "address",
              "city",
@@ -1484,8 +1484,8 @@ Delete an existing image.
              "state",
              "squareFt",
              "images": ["image url"]
-       }
-    }]"
+       }"
+    }]
     ```
 
 ## Create a Bookmark
