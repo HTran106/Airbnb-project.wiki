@@ -1464,13 +1464,13 @@ Delete an existing image.
   - Body:
 
     ```json
-    "Bookings" : [{
+    "Bookings" : {
       "id",
       "spotId",
       "userId",
       "createdAt",
       "updatedAt",
-      "Spot": "{
+      "Spot": {
              "id",
              "address",
              "city",
@@ -1484,8 +1484,8 @@ Delete an existing image.
              "state",
              "squareFt",
              "images": ["image url"]
-       }"
-    }]
+       }
+    }
     ```
 
 ## Create a Bookmark
