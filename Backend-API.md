@@ -253,7 +253,7 @@ Returns all the spots.
           "price": 123,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36",
-          "previewImage": "image url"
+          "images": ["images url"]
         }
       ]
     }
@@ -294,7 +294,14 @@ Returns all the spots owned (created) by the current user.
           "price": 123,
           "createdAt": "2021-11-19 20:39:36",
           "updatedAt": "2021-11-19 20:39:36",
-          "previewImage": "image url"
+          "previewImage": "image url",
+          "User": {
+             "id",
+             "firstName",
+             "lastName",
+             "profileImage",
+             "createdAt"
+          }
         }
       ]
     }
@@ -406,7 +413,13 @@ Creates and returns a new spot.
       "description": "Place where web developers are created",
       "price": 123,
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "updatedAt": "2021-11-19 20:39:36",
+      "images": [url]
+      "Owner": {
+          "id",
+          "firstName",
+          "lastName"
+      }
     }
     ```
 
@@ -485,6 +498,7 @@ Updates and returns an existing spot.
       "price": 123,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-20 10:06:40"
+      "images": [url]
     }
     ```
 
@@ -548,8 +562,7 @@ Deletes an existing spot.
 
     ```json
     {
-      "message": "Successfully deleted",
-      "statusCode": 200
+       "id": "spotId"
     }
     ```
 
@@ -653,6 +666,21 @@ Returns all the reviews that belong to a spot specified by id.
             "firstName": "John",
             "lastName": "Smith"
           },
+          "Spot": {
+             "id",
+             "address",
+             "city",
+             "country",
+             "description",
+             "lat",
+             "lng",
+             "name",
+             "ownerId",
+             "price",
+             "state",
+             "squareFt",
+             "images": ["image url"]
+          }
           "images": ["image url"]
         }
       ]
@@ -708,7 +736,13 @@ Create and return a new review for a spot specified by id.
       "review": "This was an awesome spot!",
       "stars": 5,
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36"
+      "updatedAt": "2021-11-19 20:39:36",
+      "User": {
+         "id",
+         "firstName",
+         "lastName",
+         "profileImage"
+      }
     }
     ```
 
@@ -794,7 +828,28 @@ Update and return an existing review.
       "review": "This was an awesome spot!",
       "stars": 5,
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-20 10:06:40"
+      "updatedAt": "2021-11-20 10:06:40",
+      "Spot": {
+             "id",
+             "address",
+             "city",
+             "country",
+             "description",
+             "lat",
+             "lng",
+             "name",
+             "ownerId",
+             "price",
+             "state",
+             "squareFt",
+             "images": ["image url"]
+       },
+       "User": {
+          "id",
+          "firstName",
+          "lastName",
+          "profileImage"
+       }
     }
     ```
 
@@ -851,6 +906,7 @@ Delete an existing review.
 
     ```json
     {
+      "id",
       "message": "Successfully deleted",
       "statusCode": 200
     }
@@ -905,7 +961,7 @@ Return all the bookings that the current user has made.
             "lng": -122.4730327,
             "name": "App Academy",
             "price": 123,
-            "previewImage": "image url"
+            "images": [url]
           },
           "userId": 2,
           "startDate": "2021-11-19",
@@ -941,7 +997,22 @@ Return all the bookings for a spot specified by id.
         {
           "spotId": 1,
           "startDate": "2021-11-19",
-          "endDate": "2021-11-19"
+          "endDate": "2021-11-19",
+          "Spot": {
+             "id",
+             "address",
+             "city",
+             "country",
+             "description",
+             "lat",
+             "lng",
+             "name",
+             "ownerId",
+             "price",
+             "state",
+             "squareFt",
+             "images": ["image url"]
+          }
         }
       ]
     }
@@ -963,6 +1034,21 @@ Return all the bookings for a spot specified by id.
             "firstName": "John",
             "lastName": "Smith"
           },
+          "Spot": {
+             "id",
+             "address",
+             "city",
+             "country",
+             "description",
+             "lat",
+             "lng",
+             "name",
+             "ownerId",
+             "price",
+             "state",
+             "squareFt",
+             "images": ["image url"]
+          }
           "id": 1,
           "spotId": 1,
           "userId": 2,
@@ -1088,7 +1174,22 @@ Update and return an existing booking.
       "startDate": "2021-11-19",
       "endDate": "2021-11-19",
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-20 10:06:40"
+      "updatedAt": "2021-11-20 10:06:40",
+      "Spot": {
+             "id",
+             "address",
+             "city",
+             "country",
+             "description",
+             "lat",
+             "lng",
+             "name",
+             "ownerId",
+             "price",
+             "state",
+             "squareFt",
+             "images": ["image url"]
+       }
     }
     ```
 
@@ -1160,8 +1261,7 @@ Delete an existing booking.
 
     ```json
     {
-      "message": "Successfully deleted",
-      "statusCode": 200
+      "id"
     }
     ```
 
@@ -1349,110 +1449,103 @@ Delete an existing image.
     }
     ```
 
-
-## Get all messages for current User
-Return all the messages belonging to the current user.
-
+## GET MY BOOKMARKS
 - Require Authentication: true
 - Request
 
   - Method: Get
-  - URL: /api/my/messages
-  - Body: none
+  - URL: /api/my/bookmarks  - Body: none
 
 - Successful Response
+
   - Status Code: 200
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
-    {
-      "Messages": [
-        {
-          "id": 1,
-          "body": "Hello World",
-          "senderId": "2",
-          "recipientId": "1",
-          "messageId": 1
-        }
-      ]
-    }
+    Bookings: [{
+      "id",
+      "spotId",
+      "userId",
+      "createdAt",
+      "updatedAt",
+      "Spot": {
+             "id",
+             "address",
+             "city",
+             "country",
+             "description",
+             "lat",
+             "lng",
+             "name",
+             "ownerId",
+             "price",
+             "state",
+             "squareFt",
+             "images": ["image url"]
+       }
+    }]
     ```
 
-## Get messages by messageId
-Return all the messages from sender and recipient by messageId
+## Create a Bookmark
 
-- Require Authentication: true
-- Request
-
-  - Method: Get
-  - URL: /api/my/messages/:messageId
-  - Body: none
-
-- Successful Response
-  - Status Code: 200
-  - Headers:
-    - Content-Type: application/json
-  - Body:
-
-    ```json
-    {
-      "Messages": [
-        {
-          "id": 1,
-          "body": "Hello World",
-          "senderId": "2",
-          "recipientId": "1",
-          "messageId": 1
-        }
-      ]
-    }
-    ```
-
-## Send a new message
-Create/send a new message to a different user
+Creates and returns a new bookmark.
 
 - Require Authentication: true
 - Request
 
   - Method: Post
-  - URL: /api/my/messages/
-  - Body:
-    ```json
-    {
-      "messageId": "1",
-      "body": "Hello World",
-      "senderId": "2",
-      "recipientId": "1"
-    }
-    ```
-
-## delete a message
-Delete an existing message/chat
-
-- Require Authentication: true
-- Require proper authorization: Message must belong to the current user
-- Request
-
-  - Method: Delete
-  - URL: /api/my/messages/:messageId
+  - URL: /api/bookmarks/:spotId
+  - Headers:
+    - Content-Type: application/json
   - Body: none
+    
 
 - Successful Response
 
-  - Status Code: 200
+  - Status Code: 201
   - Headers:
     - Content-Type: application/json
   - Body:
 
     ```json
     {
-      "message": "Successfully deleted",
-      "statusCode": 200
+      "id",
+      "spotId",
+      "userId",
+      "createdAt",
+      "updatedAt"
     }
     ```
 
+## Create a Bookmark
+
+Delets a bookmark.
+
+- Require Authentication: true
+- Request
+
+  - Method: Delete
+  - URL: /api/bookmarks/:spotId
+  - Headers:
+    - Content-Type: application/json
+  - Body: none
+    
+
+- Successful Response
+
+  - Status Code: 201
+  - Headers:
+    - Content-Type: application/json
+  - Body:
+
+    ```json
+    {
+      "id",
+      "message": "Bookmark deleted
+    }
+    ```
 
 ## Add Query Filters to Get All Spots
 
