@@ -1464,7 +1464,7 @@ Delete an existing image.
   - Body:
 
     ```json
-    Bookings: [{
+    "Bookings" : "[{
       "id",
       "spotId",
       "userId",
@@ -1485,7 +1485,7 @@ Delete an existing image.
              "squareFt",
              "images": ["image url"]
        }
-    }]
+    }]"
     ```
 
 ## Create a Bookmark
@@ -1543,7 +1543,7 @@ Delets a bookmark.
     ```json
     {
       "id",
-      "message": "Bookmark deleted
+      "message": "Bookmark deleted"
     }
     ```
 
