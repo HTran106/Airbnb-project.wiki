@@ -1449,7 +1449,7 @@ Delete an existing image.
     }
     ```
 
-## GET MY BOOKMARKS
+## Get my bookmarks
 - Require Authentication: true
 - Request
 
@@ -1464,7 +1464,7 @@ Delete an existing image.
   - Body:
 
     ```json
-    "Bookings" : {
+    "Bookmarks" : {
       "id",
       "spotId",
       "userId",
