@@ -1,1 +1,1 @@
-![Welcome View](https://airbnb-files.s3.us-west-1.amazonaws.com/My+project.png)
+![Welcome View](https://airbnb-files.s3.us-west-1.amazonaws.com/welcome.png)
