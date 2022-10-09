@@ -1,1 +1,1 @@
-![Welcome View](https://airbnb-files.s3.us-west-1.amazonaws.com/Screen_Recording_2022-10-09_at_11_56_54_AM_AdobeExpress+(2).gif)
+![Welcome View](https://airbnb-files.s3.us-west-1.amazonaws.com/Screen_Recording_2022-10-09_at_11_56_54_AM_AdobeExpress.gif)
